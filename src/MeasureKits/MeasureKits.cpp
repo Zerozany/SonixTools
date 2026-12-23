@@ -38,7 +38,7 @@ namespace Private
 
 MeasureKits::MeasureKits()
 {
-    auto measureFile{cmrc::SonixToolsR::get_filesystem().open("config/measure.toml")};
+    auto measureFile{cmrc::SonixToolsR::get_filesystem().open("config/measure/measure.toml")};
     Private::measureTable = toml::parse(std::string_view{measureFile.begin(), measureFile.size()});
 }
 
