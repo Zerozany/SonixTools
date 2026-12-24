@@ -1,4 +1,4 @@
-[[part]]
+[[Part]]
 index = 0
 partname = "vascular"
 indexprobe = "linear"
@@ -7,7 +7,7 @@ C = "vascular"
 D = "vascular"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 1
 partname = "smallparts"
 indexprobe = "linear"
@@ -16,7 +16,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 2
 partname = "musculoskeletal"
 indexprobe = "linear"
@@ -25,7 +25,7 @@ C = "musculoskeletal"
 D = "musculoskeletal"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 3
 partname = "abdominal"
 indexprobe = "convex"
@@ -34,7 +34,7 @@ C = "abdominal"
 D = "abdominal"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 4
 partname = "gynecology"
 indexprobe = "convex"
@@ -43,7 +43,7 @@ C = "gynecology"
 D = "gynecology"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 5
 partname = "urology"
 indexprobe = "convex"
@@ -52,7 +52,7 @@ C = "urology"
 D = "urology"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 6
 partname = "nose"
 indexprobe = "rhinitis"
@@ -61,7 +61,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 7
 partname = "endometrium"
 indexprobe = "rhinitis"
@@ -70,7 +70,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 8
 partname = "Face-neck"
 indexprobe = "L12-18N"
@@ -79,7 +79,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 9
 partname = "smallparts"
 indexprobe = "L5-9N"
@@ -88,7 +88,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 10
 partname = "smallparts"
 indexprobe = "L8-16N"
@@ -97,7 +97,7 @@ C = "L816smallpartsC"
 D = "L816smallpartsD"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 11
 partname = "face_masseter"
 indexprobe = "L8-14N"
@@ -106,7 +106,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 12
 partname = "abdominal"
 indexprobe = "C2-4N"
@@ -115,7 +115,7 @@ C = "abdominalnew"
 D = "abdominal"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 15
 partname = "Forehead"
 indexprobe = "L12-18N"
@@ -124,7 +124,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 17
 partname = "Midface"
 indexprobe = "L12-5N"
@@ -133,7 +133,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 18
 partname = "Perioral"
 indexprobe = "L12-18N"
@@ -142,7 +142,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 19
 partname = "Periorbital"
 indexprobe = "L12-18N"
@@ -151,7 +151,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 21
 partname = "Muscle"
 indexprobe = "L12-5N"
@@ -160,7 +160,7 @@ C = "smallpartssm"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 22
 partname = "Temple"
 indexprobe = "L12-18N"
@@ -169,7 +169,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 23
 partname = "Face_general"
 indexprobe = "L8-14N"
@@ -178,7 +178,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 24
 partname = "Face-neck"
 indexprobe = "L8-14N"
@@ -187,7 +187,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 25
 partname = "SUR"
 indexprobe = "C8-16N"
@@ -196,7 +196,7 @@ C = "abdominal1"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 27
 partname = "PIGI"
 indexprobe = "L2-5N"
@@ -205,7 +205,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 28
 partname = "temple"
 indexprobe = "L8-14N"
@@ -214,7 +214,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 29
 partname = "Uterus"
 indexprobe = "L8-4V"
@@ -223,7 +223,7 @@ C = "rectum"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 30
 partname = "SURI"
 indexprobe = "C8-16N"
@@ -232,7 +232,7 @@ C = "abdominal1"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 31
 partname = "FMuscle"
 indexprobe = "L8-14N"
@@ -241,7 +241,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 32
 partname = "ICE"
 indexprobe = "L14"
@@ -250,7 +250,7 @@ C = "smallparts"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 33
 partname = "Turtle"
 indexprobe = "50"
@@ -259,7 +259,7 @@ C = "abdominalnew"
 D = "abdominal"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 34
 partname = "Torttoise"
 indexprobe = "50"
@@ -268,7 +268,7 @@ C = "abdominalnew"
 D = "abdominal"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 35
 partname = "Terrapin"
 indexprobe = "50"
@@ -277,7 +277,7 @@ C = "abdominalnew"
 D = "abdominal"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 36
 partname = "BBvet"
 indexprobe = "L8-4V"
@@ -286,7 +286,7 @@ C = "rectum"
 D = "smallparts"
 soundspeed = 1540
 
-[[part]]
+[[Part]]
 index = 37
 partname = "PIG2"
 indexprobe = "L2-5N"

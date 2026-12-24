@@ -1,7 +1,8 @@
 _Pragma("once");
 #include <vector>
 
-#include "Part.hpp"
+#include "DeviceSetting.h"
+#include "Probe.hpp"
 
 #if defined(_WIN32) && defined(_MSC_VER)
     #ifdef SONIXTOOLS_BUILDING
@@ -15,20 +16,13 @@ _Pragma("once");
     #define SONIXTOOLS_DLL
 #endif
 
-class SONIXTOOLS_DLL PartsManager
+class SONIXTOOLS_DLL ProbesSetting : public DeviceSetting<Probe>
 {
 public:
-    static auto instance() -> PartsManager*;
+    static auto instance() -> ProbesSetting*;
 
-    ~PartsManager() noexcept = default;
-
-    auto parts() const -> std::vector<Part>;
+    ~ProbesSetting() noexcept = default;
 
 private:
-    explicit PartsManager(/* args */);
-
-    auto init() -> void;
-
-private:
-    std::vector<Part> m_parts{};
+    explicit ProbesSetting(/* args */);
 };
