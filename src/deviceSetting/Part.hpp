@@ -3,7 +3,7 @@ _Pragma("once");
 
 struct Part
 {
-    std::string   index{};
+    std::uint32_t index{};
     std::string   partname{};
     std::string   indexprobe{};
     std::string   B{};

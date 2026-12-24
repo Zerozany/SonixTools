@@ -18,11 +18,15 @@ _Pragma("once");
 class SONIXTOOLS_DLL PartsManager
 {
 public:
-    explicit PartsManager(/* args */);
+    static auto instance() -> PartsManager*;
 
     ~PartsManager() noexcept = default;
 
+    auto parts() const -> std::vector<Part>;
+
 private:
+    explicit PartsManager(/* args */);
+
     auto init() -> void;
 
 private:
