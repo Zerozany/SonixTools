@@ -1,6 +1,9 @@
 _Pragma("once");
 #include <vector>
-#include <string>
+#include <Part.hpp>
+#include <Probe.hpp>
+#include <Depth.hpp>
+#include <BMode.hpp>
 
 #if defined(_WIN32) && defined(_MSC_VER)
     #ifdef SONIXTOOLS_BUILDING
@@ -18,7 +21,7 @@ template <typename DataType>
 class SONIXTOOLS_DLL DeviceSetting
 {
 public:
-    explicit DeviceSetting(const std::string& _tomlPath);
+    explicit DeviceSetting();
 
     virtual ~DeviceSetting() noexcept = default;
 
@@ -29,7 +32,11 @@ protected:
 
 protected:
     std::vector<DataType> m_values{};
-
-private:
-    std::string m_tomlPath{};
 };
+
+#if !defined(SONIXTOOLS_BUILDING)
+extern template class DeviceSetting<Part>;
+extern template class DeviceSetting<Probe>;
+extern template class DeviceSetting<Depth>;
+extern template class DeviceSetting<BMode>;
+#endif

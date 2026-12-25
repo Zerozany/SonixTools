@@ -1,8 +1,7 @@
-[[depth]]
-index = 0
-depthname = "linear"
-samplerate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
-depthvalues = [
+[[Depth]]
+probeName = "linear"
+sampleRate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
+depthValues = [
     0.02464,
     0.03696,
     0.0493,
@@ -14,17 +13,15 @@ depthvalues = [
     0.1232,
 ]
 
-[[depth]]
-index = 1
-depthname = "convex"
-samplerate = [4, 5, 6, 7, 8, 9, 10]
-depthvalues = [0.09856, 0.1232, 0.14784, 0.17248, 0.19712, 0.221760, 0.2464]
+[[Depth]]
+probeName = "convex"
+sampleRate = [4, 5, 6, 7, 8, 9, 10]
+depthValues = [0.09856, 0.1232, 0.14784, 0.17248, 0.19712, 0.221760, 0.2464]
 
-[[depth]]
-index = 2
-depthname = "rhinitis"
-samplerate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
-depthvalues = [
+[[Depth]]
+probeName = "rhinitis"
+sampleRate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
+depthValues = [
     0.02464,
     0.03696,
     0.0493,
@@ -36,17 +33,15 @@ depthvalues = [
     0.1232,
 ]
 
-[[depth]]
-index = 3
-depthname = "L12-18N"
-samplerate = [2, 3, 4, 5]
-depthvalues = [0.02464, 0.03696, 0.0493, 0.0616]
+[[Depth]]
+probeName = "L12-18N"
+sampleRate = [2, 3, 4, 5]
+depthValues = [0.02464, 0.03696, 0.0493, 0.0616]
 
-[[depth]]
-index = 4
-depthname = "L5-9N"
-samplerate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
-depthvalues = [
+[[Depth]]
+probeName = "L5-9N"
+sampleRate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
+depthValues = [
     0.02464,
     0.03696,
     0.0493,
@@ -58,23 +53,20 @@ depthvalues = [
     0.1232,
 ]
 
-[[depth]]
-index = 5
-depthname = "L8-16N"
-samplerate = [2, 3, 4, 5, 6]
-depthvalues = [0.02464, 0.03696, 0.0493, 0.0616, 0.0739]
+[[Depth]]
+probeName = "L8-16N"
+sampleRate = [2, 3, 4, 5, 6]
+depthValues = [0.02464, 0.03696, 0.0493, 0.0616, 0.0739]
 
-[[depth]]
-index = 6
-depthname = "L6-14N"
-samplerate = [2, 3, 4, 5, 6]
-depthvalues = [0.02464, 0.03696, 0.0493, 0.0616, 0.0739]
+[[Depth]]
+probeName = "L6-14N"
+sampleRate = [2, 3, 4, 5, 6]
+depthValues = [0.02464, 0.03696, 0.0493, 0.0616, 0.0739]
 
-[[depth]]
-index = 7
-depthname = "C8-16N"
-samplerate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
-depthvalues = [
+[[Depth]]
+probeName = "C8-16N"
+sampleRate = [2, 3, 4, 5, 6, 7, 8, 9, 10]
+depthValues = [
     0.05928,
     0.07392,
     0.09856,
@@ -86,20 +78,17 @@ depthvalues = [
     0.2464,
 ]
 
-[[depth]]
-index = 8
-depthname = "L2-5N"
-samplerate = [4, 5, 6, 7, 8, 9, 10]
-depthvalues = [0.09856, 0.1232, 0.14784, 0.17248, 0.19712, 0.221760, 0.2464]
+[[Depth]]
+probeName = "L2-5N"
+sampleRate = [4, 5, 6, 7, 8, 9, 10]
+depthValues = [0.09856, 0.1232, 0.14784, 0.17248, 0.19712, 0.221760, 0.2464]
 
-[[depth]]
-index = 9
-depthname = "LinearPig"
-samplerate = [8, 9, 10]
-depthvalues = [0.0986, 0.1109, 0.1232]
+[[Depth]]
+probeName = "LinearPig"
+sampleRate = [8, 9, 10]
+depthValues = [0.0986, 0.1109, 0.1232]
 
-[[depth]]
-index = 10
-depthname = "convex 1"
-samplerate = [2, 3, 4]
-depthvalues = [0.0493, 0.0616, 0.09856]
+[[Depth]]
+probeName = "convex 1"
+sampleRate = [2, 3, 4]
+depthValues = [0.0493, 0.0616, 0.09856]

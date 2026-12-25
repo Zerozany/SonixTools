@@ -4,10 +4,10 @@ _Pragma("once");
 struct Part
 {
     std::uint32_t index{};
-    std::string   partname{};
-    std::string   indexprobe{};
-    std::string   B{};
-    std::string   C{};
-    std::string   D{};
-    std::uint32_t soundspeed{};
+    std::uint32_t soundSpeed{};
+    std::string   partName{};
+    std::string   indexProbe{};
+    std::string   bMode{};
+    std::string   cMode{};
+    std::string   dMode{};
 };

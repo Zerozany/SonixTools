@@ -1,296 +1,296 @@
 [[Part]]
 index = 0
-partname = "vascular"
-indexprobe = "linear"
-B = "vascular"
-C = "vascular"
-D = "vascular"
-soundspeed = 1540
+partName = "vascular"
+indexProbe = "linear"
+bMode = "vascular"
+cMode = "vascular"
+dMode = "vascular"
+soundSpeed = 1540
 
 [[Part]]
 index = 1
-partname = "smallparts"
-indexprobe = "linear"
-B = "smallparts"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "smallparts"
+indexProbe = "linear"
+bMode = "smallparts"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 2
-partname = "musculoskeletal"
-indexprobe = "linear"
-B = "musculoskeletal"
-C = "musculoskeletal"
-D = "musculoskeletal"
-soundspeed = 1540
+partName = "musculoskeletal"
+indexProbe = "linear"
+bMode = "musculoskeletal"
+cMode = "musculoskeletal"
+dMode = "musculoskeletal"
+soundSpeed = 1540
 
 [[Part]]
 index = 3
-partname = "abdominal"
-indexprobe = "convex"
-B = "abdominal"
-C = "abdominal"
-D = "abdominal"
-soundspeed = 1540
+partName = "abdominal"
+indexProbe = "convex"
+bMode = "abdominal"
+cMode = "abdominal"
+dMode = "abdominal"
+soundSpeed = 1540
 
 [[Part]]
 index = 4
-partname = "gynecology"
-indexprobe = "convex"
-B = "gynecology"
-C = "gynecology"
-D = "gynecology"
-soundspeed = 1540
+partName = "gynecology"
+indexProbe = "convex"
+bMode = "gynecology"
+cMode = "gynecology"
+dMode = "gynecology"
+soundSpeed = 1540
 
 [[Part]]
 index = 5
-partname = "urology"
-indexprobe = "convex"
-B = "urology"
-C = "urology"
-D = "urology"
-soundspeed = 1540
+partName = "urology"
+indexProbe = "convex"
+bMode = "urology"
+cMode = "urology"
+dMode = "urology"
+soundSpeed = 1540
 
 [[Part]]
 index = 6
-partname = "nose"
-indexprobe = "rhinitis"
-B = "nose"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "nose"
+indexProbe = "rhinitis"
+bMode = "nose"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 7
-partname = "endometrium"
-indexprobe = "rhinitis"
-B = "endometrium"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "endometrium"
+indexProbe = "rhinitis"
+bMode = "endometrium"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 8
-partname = "Face-neck"
-indexprobe = "L12-18N"
-B = "L12I8smallparts"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Face-neck"
+indexProbe = "L12-18N"
+bMode = "L12I8smallparts"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 9
-partname = "smallparts"
-indexprobe = "L5-9N"
-B = "vascular"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "smallparts"
+indexProbe = "L5-9N"
+bMode = "vascular"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 10
-partname = "smallparts"
-indexprobe = "L8-16N"
-B = "L816smallparts"
-C = "L816smallpartsC"
-D = "L816smallpartsD"
-soundspeed = 1540
+partName = "smallparts"
+indexProbe = "L8-16N"
+bMode = "L816smallparts"
+cMode = "L816smallpartsC"
+dMode = "L816smallpartsD"
+soundSpeed = 1540
 
 [[Part]]
 index = 11
-partname = "face_masseter"
-indexprobe = "L8-14N"
-B = "L814smallparts"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "face_masseter"
+indexProbe = "L8-14N"
+bMode = "L814smallparts"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 12
-partname = "abdominal"
-indexprobe = "C2-4N"
-B = "abdominal"
-C = "abdominalnew"
-D = "abdominal"
-soundspeed = 1540
+partName = "abdominal"
+indexProbe = "C2-4N"
+bMode = "abdominal"
+cMode = "abdominalnew"
+dMode = "abdominal"
+soundSpeed = 1540
 
 [[Part]]
 index = 15
-partname = "Forehead"
-indexprobe = "L12-18N"
-B = "L1218smallparts15"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Forehead"
+indexProbe = "L12-18N"
+bMode = "L1218smallparts15"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 17
-partname = "Midface"
-indexprobe = "L12-5N"
-B = "L1218smallparts0eri_smallparts"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Midface"
+indexProbe = "L12-5N"
+bMode = "L1218smallparts0eri_smallparts"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 18
-partname = "Perioral"
-indexprobe = "L12-18N"
-B = "L1218smallparts2sri_musculoskeletal"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Perioral"
+indexProbe = "L12-18N"
+bMode = "L1218smallparts2sri_musculoskeletal"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 19
-partname = "Periorbital"
-indexprobe = "L12-18N"
-B = "L1218smallparts3sri_smallparts"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Periorbital"
+indexProbe = "L12-18N"
+bMode = "L1218smallparts3sri_smallparts"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 21
-partname = "Muscle"
-indexprobe = "L12-5N"
-B = "L1218smallparts0sri_smallparts"
-C = "smallpartssm"
-D = "smallparts"
-soundspeed = 1540
+partName = "Muscle"
+indexProbe = "L12-5N"
+bMode = "L1218smallparts0sri_smallparts"
+cMode = "smallpartssm"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 22
-partname = "Temple"
-indexprobe = "L12-18N"
-B = "L1218smallparts0sri_musculoskeletal110"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Temple"
+indexProbe = "L12-18N"
+bMode = "L1218smallparts0sri_musculoskeletal110"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 23
-partname = "Face_general"
-indexprobe = "L8-14N"
-B = "L814smallparts12_5"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Face_general"
+indexProbe = "L8-14N"
+bMode = "L814smallparts12_5"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 24
-partname = "Face-neck"
-indexprobe = "L8-14N"
-B = "L814smallparts12_5Link"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "Face-neck"
+indexProbe = "L8-14N"
+bMode = "L814smallparts12_5Link"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 25
-partname = "SUR"
-indexprobe = "C8-16N"
-B = "L1218smallparts C"
-C = "abdominal1"
-D = "smallparts"
-soundspeed = 1540
+partName = "SUR"
+indexProbe = "C8-16N"
+bMode = "L1218smallparts cMode"
+cMode = "abdominal1"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 27
-partname = "PIGI"
-indexprobe = "L2-5N"
-B = "nose"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "PIGI"
+indexProbe = "L2-5N"
+bMode = "nose"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 28
-partname = "temple"
-indexprobe = "L8-14N"
-B = "L814smallparts12"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "temple"
+indexProbe = "L8-14N"
+bMode = "L814smallparts12"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 29
-partname = "Uterus"
-indexprobe = "L8-4V"
-B = "Rectum1"
-C = "rectum"
-D = "smallparts"
-soundspeed = 1540
+partName = "Uterus"
+indexProbe = "L8-4V"
+bMode = "Rectum1"
+cMode = "rectum"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 30
-partname = "SURI"
-indexprobe = "C8-16N"
-B = "C8-16N"
-C = "abdominal1"
-D = "smallparts"
-soundspeed = 1540
+partName = "SURI"
+indexProbe = "C8-16N"
+bMode = "C8-16N"
+cMode = "abdominal1"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 31
-partname = "FMuscle"
-indexprobe = "L8-14N"
-B = "L814smallparts12m"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "FMuscle"
+indexProbe = "L8-14N"
+bMode = "L814smallparts12m"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 32
-partname = "ICE"
-indexprobe = "L14"
-B = "ICE11"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "ICE"
+indexProbe = "L14"
+bMode = "ICE11"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 33
-partname = "Turtle"
-indexprobe = "50"
-B = "gui gui"
-C = "abdominalnew"
-D = "abdominal"
-soundspeed = 1540
+partName = "Turtle"
+indexProbe = "50"
+bMode = "gui gui"
+cMode = "abdominalnew"
+dMode = "abdominal"
+soundSpeed = 1540
 
 [[Part]]
 index = 34
-partname = "Torttoise"
-indexprobe = "50"
-B = "GUI"
-C = "abdominalnew"
-D = "abdominal"
-soundspeed = 1540
+partName = "Torttoise"
+indexProbe = "50"
+bMode = "GUI"
+cMode = "abdominalnew"
+dMode = "abdominal"
+soundSpeed = 1540
 
 [[Part]]
 index = 35
-partname = "Terrapin"
-indexprobe = "50"
-B = "GUI1"
-C = "abdominalnew"
-D = "abdominal"
-soundspeed = 1540
+partName = "Terrapin"
+indexProbe = "50"
+bMode = "GUI1"
+cMode = "abdominalnew"
+dMode = "abdominal"
+soundSpeed = 1540
 
 [[Part]]
 index = 36
-partname = "BBvet"
-indexprobe = "L8-4V"
-B = "Rectum2"
-C = "rectum"
-D = "smallparts"
-soundspeed = 1540
+partName = "BBvet"
+indexProbe = "L8-4V"
+bMode = "Rectum2"
+cMode = "rectum"
+dMode = "smallparts"
+soundSpeed = 1540
 
 [[Part]]
 index = 37
-partname = "PIG2"
-indexprobe = "L2-5N"
-B = "nose2"
-C = "smallparts"
-D = "smallparts"
-soundspeed = 1540
+partName = "PIG2"
+indexProbe = "L2-5N"
+bMode = "nose2"
+cMode = "smallparts"
+dMode = "smallparts"
+soundSpeed = 1540

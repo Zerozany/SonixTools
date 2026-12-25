@@ -13,6 +13,8 @@ cmrc_add_resources(${PROJECT_NAME}-resources
     "${CMAKE_CURRENT_SOURCE_DIR}/config/measure/measure.toml"
     "${CMAKE_CURRENT_SOURCE_DIR}/config/deviceSetting/parts.toml"
     "${CMAKE_CURRENT_SOURCE_DIR}/config/deviceSetting/probes.toml"
+    "${CMAKE_CURRENT_SOURCE_DIR}/config/deviceSetting/depths.toml"
+    "${CMAKE_CURRENT_SOURCE_DIR}/config/deviceSetting/bModes.toml"
 )
 
 file(GLOB_RECURSE INCLUDEDIR LIST_DIRECTORIES true

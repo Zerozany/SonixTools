@@ -1,0 +1,2572 @@
+[[BMode]]
+index = 0
+txFreq = 7500000
+depthIndex = 2
+persistence = 2
+tri = 2
+logD = 62
+logG = 88
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1001
+contrast = 85
+bright = 80
+isOpenrxCompound = 1
+btoCAddb = 40
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "vascular"
+txCycles = "2 period"
+txPosition = "linear_vascular"
+gain = [5.0, 1.0, 0.0, 99.0]
+atgc = [
+    16800.0,
+    28141.0,
+    34601.0,
+    36713.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    320.0,
+    740.0,
+    938.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+]
+demodulation = [6800000.0, 200000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 1
+txFreq = 8000000
+depthIndex = 2
+persistence = 3
+tri = 2
+logD = 80
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1001
+contrast = 85
+bright = 80
+isOpenrxCompound = 1
+btoCAddb = 40
+fboContrast = 0
+attenuation = 0.6
+mi = 1.2
+ti = 1.2
+bMode = "smallparts"
+txCycles = "2 period"
+txPosition = "linear_musculoskeletal"
+gain = [30.0, 1.0, 0.0, 99.0]
+atgc = [
+    19800.0,
+    28141.0,
+    34601.0,
+    36713.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    320.0,
+    740.0,
+    938.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+]
+demodulation = [7800000.0, 200000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 2
+txFreq = 10000000
+depthIndex = 2
+persistence = 1
+tri = 2
+logD = 60
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1003
+contrast = 75
+bright = 50
+isOpenrxCompound = 1
+btoCAddb = 40
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "musculoskeletal"
+txCycles = "2 period"
+txPosition = "linear_musculoskeletal"
+gain = [40.0, 1.0, 0.0, 99.0]
+atgc = [
+    16800.0,
+    28141.0,
+    34601.0,
+    36713.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    320.0,
+    740.0,
+    938.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    1614.0,
+]
+demodulation = [9000000.0, 500000.0, 0.05]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 3
+txFreq = 3500000
+depthIndex = 3
+persistence = 1
+tri = 2
+logD = 80
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 0
+rxCompoundAngle = 0
+frameRate = 8
+postProcess = 1013
+contrast = 75
+bright = 70
+isOpenrxCompound = 1
+btoCAddb = -10
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "abdominal"
+txCycles = "2 period"
+txPosition = "convex_abdominal"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    5075.0,
+    11141.0,
+    21601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    674.0,
+    1042.0,
+    1500.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    2186.0,
+    4311.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [3500000.0, 50000.0, 0.16]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 4
+txFreq = 3500000
+depthIndex = 3
+persistence = 1
+tri = 2
+logD = 90
+logG = 90
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 8
+postProcess = 1005
+contrast = 75
+bright = 60
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "gynecology"
+txCycles = "2 period"
+txPosition = "convex_gynecology"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    5075.0,
+    11141.0,
+    21601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    674.0,
+    1042.0,
+    1500.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    2186.0,
+    4311.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [3500000.0, 50000.0, 0.16]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 5
+txFreq = 4500000
+depthIndex = 2
+persistence = 1
+tri = 2
+logD = 85
+logG = 65
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 8
+postProcess = 1006
+contrast = 75
+bright = 50
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "urology"
+txCycles = "2 period"
+txPosition = "convex_urology"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    5075.0,
+    11141.0,
+    21601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    674.0,
+    1042.0,
+    1500.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    2186.0,
+    4311.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [4500000.0, 70000.0, 0.16]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 6
+txFreq = 3500000
+depthIndex = 2
+persistence = 1
+tri = 2
+logD = 65
+logG = 75
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 30
+postProcess = 1001
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "nose"
+txCycles = "2 period"
+txPosition = "convex_urology"
+gain = [15.0, 1.0, 0.0, 99.0]
+atgc = [
+    21977.0,
+    28177.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+]
+dtgc = [
+    185.0,
+    349.0,
+    350.0,
+    400.0,
+    414.0,
+    614.0,
+    650.0,
+    700.0,
+    800.0,
+    900.0,
+    1000.0,
+    1200.0,
+    1500.0,
+    1700.0,
+    1900.0,
+    2200.0,
+]
+demodulation = [3500000.0, 50000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 7
+txFreq = 10000000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 60
+logG = 80
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 20
+postProcess = 1002
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "endometrium"
+txCycles = "2 period"
+txPosition = "linear_smallparts"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    4500.0,
+    8200.0,
+    22353.0,
+    33236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    70.0,
+    130.0,
+    1100.0,
+    3300.0,
+    4100.0,
+    4300.0,
+    4071.0,
+    4600.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [9500000.0, 200000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 8
+txFreq = 10000000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 80
+logG = 75
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1008
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 40
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts"
+txCycles = "2 period"
+txPosition = "linear_musculoskeletal"
+gain = [50.0, 1.0, 0.0, 99.0]
+atgc = [
+    18372.0,
+    26161.0,
+    30225.0,
+    33000.0,
+    36000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [10000000.0, 800000.0, 0.06]
+lPFilter = [10.0, 9.5, 9.0, 8.5, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 9
+txFreq = 8000000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 60
+logG = 60
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1002
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "L59smallparts"
+txCycles = "2 period"
+txPosition = "linear_smallparts"
+gain = [70.0, 1.0, 0.0, 99.0]
+atgc = [
+    4500.0,
+    8200.0,
+    22353.0,
+    33236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    10.0,
+    30.0,
+    80.0,
+    100.0,
+    180.0,
+    220.0,
+    240.0,
+    280.0,
+    380.0,
+    300.0,
+    3000.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+]
+demodulation = [7500000.0, 200000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 10
+txFreq = 10000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 63
+logG = 55
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 10
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "L816smallparts"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    1500.0,
+    3000.0,
+    6000.0,
+    32000.0,
+    34000.0,
+    34000.0,
+    34000.0,
+    34000.0,
+    34000.0,
+    34000.0,
+    34000.0,
+    26000.0,
+    26000.0,
+    26000.0,
+    26000.0,
+    26000.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [9500000.0, 300000.0, 0.01]
+lPFilter = [9.5, 9.0, 8.5, 8.0, 8.0, 7.0, 6.0, 6.0]
+
+[[BMode]]
+index = 11
+txFreq = 10000000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 65
+logG = 75
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 20
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "L614smallparts"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [10.0, 1.0, 0.0, 99.0]
+atgc = [
+    19675.0,
+    25141.0,
+    27601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [9500000.0, 200000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 12
+txFreq = 3500000
+depthIndex = 3
+persistence = 1
+tri = 2
+logD = 80
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 8
+postProcess = 1004
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "C24NAbdominal"
+txCycles = "2 period"
+txPosition = "convex_abdominal"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    5075.0,
+    11141.0,
+    21601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    674.0,
+    1042.0,
+    1500.0,
+    1614.0,
+    1614.0,
+    1614.0,
+    2186.0,
+    4311.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [3500000.0, 50000.0, 0.16]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 14
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 58
+logG = 52
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 10
+frameRate = 27
+postProcess = 1002
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 15
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts12"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [85.0, 1.0, 0.0, 99.0]
+atgc = [
+    11500.0,
+    27000.0,
+    26000.0,
+    30000.0,
+    32000.0,
+    34000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    26000.0,
+    26000.0,
+    26000.0,
+]
+dtgc = [
+    0.0,
+    20.0,
+    420.0,
+    480.0,
+    520.0,
+    460.0,
+    480.0,
+    500.0,
+    480.0,
+    400.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+]
+demodulation = [12200000.0, 1000000.0, 0.06]
+lPFilter = [12.2, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 15
+txFreq = 15000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 55
+logG = 65
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1007
+contrast = 70
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 15
+fboContrast = 0
+attenuation = 0.6
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts11"
+txCycles = "3 period"
+txPosition = "linear_smallparts"
+gain = [85.0, 1.0, 0.0, 99.0]
+atgc = [
+    15000.0,
+    20000.0,
+    24000.0,
+    28000.0,
+    32000.0,
+    36000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+    28000.0,
+]
+dtgc = [
+    100.0,
+    280.0,
+    420.0,
+    480.0,
+    520.0,
+    460.0,
+    480.0,
+    500.0,
+    480.0,
+    400.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+]
+demodulation = [13500000.0, 1000000.0, 0.06]
+lPFilter = [13.5, 13.0, 12.5, 12.0, 11.5, 11.0, 10.0, 10.0]
+
+[[BMode]]
+index = 16
+txFreq = 10000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 80
+logG = 70
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1008
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 15
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts10"
+txCycles = "2 period"
+txPosition = "linear_musculoskeletal"
+gain = [50.0, 1.0, 0.0, 99.0]
+atgc = [
+    14500.0,
+    23000.0,
+    26000.0,
+    30000.0,
+    32000.0,
+    34000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    26000.0,
+    26000.0,
+    26000.0,
+]
+dtgc = [
+    780.0,
+    1355.0,
+    1455.0,
+    1555.0,
+    1655.0,
+    1755.0,
+    1855.0,
+    1955.0,
+    2055.0,
+    2155.0,
+    2255.0,
+    2355.0,
+    2455.0,
+    2555.0,
+    2655.0,
+    2755.0,
+]
+demodulation = [10000000.0, 800000.0, 0.06]
+lPFilter = [10.0, 9.5, 9.0, 8.5, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 17
+txFreq = 15000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 60
+logG = 68
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 80
+isOpenrxCompound = 1
+btoCAddb = 75
+fboContrast = 0
+attenuation = 0.6
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts15"
+txCycles = "3 period"
+txPosition = "linear_smallparts"
+gain = [25.0, 1.0, 0.0, 80.0]
+atgc = [
+    20372.0,
+    26161.0,
+    30225.0,
+    33000.0,
+    36000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [13800000.0, 1000000.0, 0.06]
+lPFilter = [13.8, 13.0, 12.5, 12.0, 11.5, 11.0, 10.0, 10.0]
+
+[[BMode]]
+index = 18
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 60
+logG = 90
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1001
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 15
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts12sri"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [85.0, 1.0, 0.0, 70.0]
+atgc = [
+    20000.0,
+    25000.0,
+    26000.0,
+    30000.0,
+    32000.0,
+    34000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    26000.0,
+    26000.0,
+    26000.0,
+]
+dtgc = [
+    420.0,
+    420.0,
+    420.0,
+    480.0,
+    520.0,
+    460.0,
+    480.0,
+    500.0,
+    480.0,
+    400.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+]
+demodulation = [12200000.0, 1000000.0, 0.06]
+lPFilter = [12.2, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 20
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 60
+logG = 75
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1002
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 15
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts12sri_smallparts"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [85.0, 1.0, 0.0, 99.0]
+atgc = [
+    15000.0,
+    26000.0,
+    26000.0,
+    30000.0,
+    32000.0,
+    34000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    3600036000.0,
+]
+dtgc = [
+    420.0,
+    420.0,
+    420.0,
+    480.0,
+    520.0,
+    460.0,
+    480.0,
+    500.0,
+    480.0,
+    400.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+]
+demodulation = [12200000.0, 1000000.0, 0.06]
+lPFilter = [12.2, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 21
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 62
+logG = 68
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 95
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts12sri_musculoskeletal"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [10.0, 1.0, 0.0, 99.0]
+atgc = [
+    22061.0,
+    33790.0,
+    36890.0,
+    37000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+    38000.0,
+]
+dtgc = [
+    103.0,
+    200.0,
+    363.0,
+    578.0,
+    627.0,
+    1151.0,
+    1392.0,
+    1455.0,
+    1560.0,
+    1600.0,
+    1740.0,
+    1800.0,
+    1980.0,
+    2020.0,
+    2300.0,
+    2400.0,
+]
+demodulation = [12800000.0, 1000000.0, 0.06]
+lPFilter = [12.8, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 22
+txFreq = 15000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 60
+logG = 68
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 75
+fboContrast = 0
+attenuation = 0.6
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts15sri_smallparts"
+txCycles = "2 period"
+txPosition = "lwk1"
+gain = [0.0, 1.0, 0.0, 99.0]
+atgc = [
+    20372.0,
+    26161.0,
+    30225.0,
+    33000.0,
+    36000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [13800000.0, 1000000.0, 0.06]
+lPFilter = [13.8, 13.0, 12.5, 12.0, 11.5, 11.0, 10.0, 10.0]
+
+[[BMode]]
+index = 24
+txFreq = 10000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 60
+logG = 90
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1001
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 20
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts10sri"
+txCycles = "2 period"
+txPosition = "linear_musculoskeletal"
+gain = [85.0, 1.0, 0.0, 99.0]
+atgc = [
+    13500.0,
+    26000.0,
+    26000.0,
+    30000.0,
+    32000.0,
+    34000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+]
+dtgc = [
+    780.0,
+    1300.0,
+    1455.0,
+    1555.0,
+    1655.0,
+    1755.0,
+    1855.0,
+    1955.0,
+    2055.0,
+    2155.0,
+    2255.0,
+    2355.0,
+    2455.0,
+    2555.0,
+    2655.0,
+    2755.0,
+]
+demodulation = [10000000.0, 800000.0, 0.06]
+lPFilter = [10.0, 9.5, 9.0, 8.5, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 25
+txFreq = 10000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 75
+logG = 80
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1015
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 8
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts10sri_smallparts"
+txCycles = "2 period"
+txPosition = "linear_musculoskeletal"
+gain = [20.0, 1.0, 0.0, 99.0]
+atgc = [
+    16372.0,
+    37161.0,
+    37225.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+]
+dtgc = [
+    54.0,
+    300.0,
+    840.0,
+    1150.0,
+    1210.0,
+    1200.0,
+    1360.0,
+    1420.0,
+    1580.0,
+    1600.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [10000000.0, 800000.0, 0.06]
+lPFilter = [10.0, 9.5, 9.0, 8.5, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 26
+txFreq = 10000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 60
+logG = 90
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 15
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts10sri_musculoskeletal"
+txCycles = "2 period"
+txPosition = "lwk1"
+gain = [40.0, 1.0, 0.0, 99.0]
+atgc = [
+    10138.0,
+    16161.0,
+    24025.0,
+    30000.0,
+    32000.0,
+    34000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+    36000.0,
+]
+dtgc = [
+    780.0,
+    1300.0,
+    1455.0,
+    1555.0,
+    1655.0,
+    1755.0,
+    1855.0,
+    1955.0,
+    2055.0,
+    2155.0,
+    2255.0,
+    2355.0,
+    2455.0,
+    2555.0,
+    2655.0,
+    2755.0,
+]
+demodulation = [10000000.0, 800000.0, 0.06]
+lPFilter = [10.0, 9.5, 9.0, 8.5, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 27
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 60
+logG = 60
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 30
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "L614smallparts12.5"
+txCycles = "2 period"
+txPosition = "linear_smallparts"
+gain = [1.0, 1.0, 0.0, 99.0]
+atgc = [
+    15112.0,
+    18940.0,
+    24208.0,
+    27236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    296.0,
+    458.0,
+    700.0,
+    914.0,
+    1214.0,
+    1414.0,
+    1786.0,
+    2011.0,
+    2264.0,
+    2664.0,
+    2864.0,
+    3064.0,
+    3264.0,
+    3464.0,
+    3664.0,
+    3864.0,
+]
+demodulation = [12000000.0, 1000000.0, 0.06]
+lPFilter = [12.0, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 28
+txFreq = 8000000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 73
+logG = 70
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 27
+postProcess = 1009
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 35
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "L614smallparts12.5lwk"
+txCycles = "2 period"
+txPosition = "lwk2"
+gain = [1.0, 1.0, 0.0, 99.0]
+atgc = [
+    15807.0,
+    22340.0,
+    29208.0,
+    32236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [8500000.0, 200000.0, 0.06]
+lPFilter = [8.5, 8.0, 7.5, 7.0, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 29
+txFreq = 10000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 85
+logG = 78
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1014
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 5
+fboContrast = 0
+attenuation = 0.1
+mi = 1.2
+ti = 1.2
+bMode = "L1218smallparts10sri_musculoskeletal110"
+txCycles = "2 period"
+txPosition = "linear_vascular"
+gain = [10.0, 1.0, 0.0, 99.0]
+atgc = [
+    13572.0,
+    28161.0,
+    36225.0,
+    36000.0,
+    36000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+]
+dtgc = [
+    38.0,
+    570.0,
+    1165.0,
+    1249.0,
+    1440.0,
+    1600.0,
+    1660.0,
+    1720.0,
+    1880.0,
+    1900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [10000000.0, 800000.0, 0.06]
+lPFilter = [10.0, 9.5, 9.0, 8.5, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 30
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 70
+logG = 75
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1009
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "L816smallparts C"
+txCycles = "2 period"
+txPosition = "linear_vascular"
+gain = [50.0, 1.0, 0.0, 99.0]
+atgc = [
+    18699.0,
+    20804.0,
+    24993.0,
+    32236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [13800000.0, 1000000.0, 0.06]
+lPFilter = [13.8, 13.0, 12.5, 12.0, 11.5, 11.0, 10.0, 10.0]
+
+[[BMode]]
+index = 32
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 70
+logG = 60
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 40
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "L614smallparts12"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [1.0, 1.0, 0.0, 99.0]
+atgc = [
+    14112.0,
+    19940.0,
+    24208.0,
+    32236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    396.0,
+    558.0,
+    1100.0,
+    1414.0,
+    1614.0,
+    1914.0,
+    2086.0,
+    2211.0,
+    2464.0,
+    2664.0,
+    2864.0,
+    3064.0,
+    3264.0,
+    3464.0,
+    3664.0,
+    3864.0,
+]
+demodulation = [12000000.0, 1000000.0, 0.06]
+lPFilter = [12.0, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 33
+txFreq = 6500000
+depthIndex = 3
+persistence = 1
+tri = 2
+logD = 70
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 30
+postProcess = 1011
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 5
+fboContrast = 5
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "Rectum11"
+txCycles = "2 period"
+txPosition = "L1218smallparts10sri_smallparts"
+gain = [10.0, 1.0, 0.0, 99.0]
+atgc = [
+    15975.0,
+    29141.0,
+    34601.0,
+    36713.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    201.0,
+    316.0,
+    889.0,
+    1414.0,
+    1614.0,
+    1914.0,
+    2086.0,
+    2211.0,
+    2464.0,
+    2664.0,
+    2864.0,
+    3064.0,
+    3264.0,
+    3464.0,
+    3664.0,
+    3864.0,
+]
+demodulation = [6500000.0, 200000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 34
+txFreq = 15000000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 75
+logG = 75
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 27
+postProcess = 1009
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "L816smallparts C11"
+txCycles = "2 period"
+txPosition = "convex_abdominal"
+gain = [10.0, 1.0, 0.0, 99.0]
+atgc = [
+    15807.0,
+    22340.0,
+    29208.0,
+    32236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [15000000.0, 800000.0, 0.06]
+lPFilter = [15.0, 9.5, 9.0, 8.5, 8.0, 8.0, 8.0, 8.0]
+
+[[BMode]]
+index = 35
+txFreq = 11500000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 60
+logG = 65
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 50
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 5
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "C8-16N1"
+txCycles = "2 period"
+txPosition = "linear_vascular"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    1115.0,
+    5640.0,
+    15107.0,
+    27236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    254.0,
+    442.0,
+    660.0,
+    823.0,
+    1414.0,
+    1614.0,
+    1886.0,
+    4311.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [11800000.0, 1000000.0, 0.06]
+lPFilter = [11.8, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 36
+txFreq = 12500000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 78
+logG = 60
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 27
+postProcess = 1016
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 40
+fboContrast = 0
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "L614smallparts12m"
+txCycles = "2 period"
+txPosition = "linear_smallparts_1cm"
+gain = [1.0, 1.0, 0.0, 99.0]
+atgc = [
+    14112.0,
+    21940.0,
+    30208.0,
+    32236.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    296.0,
+    658.0,
+    1000.0,
+    1214.0,
+    1614.0,
+    1914.0,
+    2086.0,
+    2211.0,
+    2464.0,
+    2664.0,
+    2864.0,
+    3064.0,
+    3264.0,
+    3464.0,
+    3664.0,
+    3864.0,
+]
+demodulation = [12000000.0, 1000000.0, 0.06]
+lPFilter = [12.0, 11.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+
+[[BMode]]
+index = 37
+txFreq = 15000000
+depthIndex = 1
+persistence = 1
+tri = 2
+logD = 60
+logG = 68
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 27
+postProcess = 1007
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 75
+fboContrast = 0
+attenuation = 0.6
+mi = 1.2
+ti = 1.2
+bMode = "ICE11"
+txCycles = "2 period"
+txPosition = "lwk1"
+gain = [20.0, 1.0, 0.0, 99.0]
+atgc = [
+    20372.0,
+    26161.0,
+    30225.0,
+    33000.0,
+    36000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+    37000.0,
+]
+dtgc = [
+    150.0,
+    280.0,
+    420.0,
+    480.0,
+    540.0,
+    600.0,
+    660.0,
+    720.0,
+    880.0,
+    900.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+    1300.0,
+]
+demodulation = [13800000.0, 1000000.0, 0.06]
+lPFilter = [13.8, 13.0, 12.5, 12.0, 11.5, 11.0, 10.0, 10.0]
+
+[[BMode]]
+index = 38
+txFreq = 5000000
+depthIndex = 2
+persistence = 1
+tri = 2
+logD = 75
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 8
+postProcess = 1004
+contrast = 75
+bright = 70
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 5
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "guigui"
+txCycles = "2 period"
+txPosition = "convex_abdominal"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    13200.0,
+    22141.0,
+    27601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    136.0,
+    463.0,
+    758.0,
+    1084.0,
+    1614.0,
+    1814.0,
+    2186.0,
+    2511.0,
+    2764.0,
+    3064.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [5000000.0, 70000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 39
+txFreq = 3500000
+depthIndex = 2
+persistence = 1
+tri = 2
+logD = 75
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 8
+postProcess = 1002
+contrast = 75
+bright = 70
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 5
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "GUI"
+txCycles = "2 period"
+txPosition = "convex_abdominal"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    13200.0,
+    22141.0,
+    27601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    136.0,
+    463.0,
+    758.0,
+    1084.0,
+    1614.0,
+    1814.0,
+    2186.0,
+    2511.0,
+    2764.0,
+    3064.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [3500000.0, 50000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 40
+txFreq = 6000000
+depthIndex = 0
+persistence = 1
+tri = 2
+logD = 75
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 0
+frameRate = 8
+postProcess = 1001
+contrast = 75
+bright = 70
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 5
+attenuation = 0.5
+mi = 1.2
+ti = 1.2
+bMode = "GUIi"
+txCycles = "2 period"
+txPosition = "convex_urology"
+gain = [60.0, 1.0, 0.0, 99.0]
+atgc = [
+    13200.0,
+    22141.0,
+    27601.0,
+    28713.0,
+    29341.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+    29968.0,
+]
+dtgc = [
+    136.0,
+    463.0,
+    758.0,
+    1084.0,
+    1614.0,
+    1814.0,
+    2186.0,
+    2511.0,
+    2764.0,
+    3064.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+    4964.0,
+]
+demodulation = [5800000.0, 70000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 41
+txFreq = 7000000
+depthIndex = 3
+persistence = 1
+tri = 2
+logD = 75
+logG = 85
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 30
+postProcess = 1008
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 5
+fboContrast = 5
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "Rectum12"
+txCycles = "2 period"
+txPosition = "L1218smallparts10sri_smallparts"
+gain = [20.0, 1.0, 0.0, 99.0]
+atgc = [
+    15975.0,
+    29141.0,
+    34601.0,
+    36713.0,
+    37341.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+    37968.0,
+]
+dtgc = [
+    201.0,
+    316.0,
+    889.0,
+    1414.0,
+    1614.0,
+    1914.0,
+    2086.0,
+    2211.0,
+    2464.0,
+    2664.0,
+    2864.0,
+    3064.0,
+    3264.0,
+    3464.0,
+    3664.0,
+    3864.0,
+]
+demodulation = [6900000.0, 200000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+[[BMode]]
+index = 42
+txFreq = 4000000
+depthIndex = 2
+persistence = 1
+tri = 2
+logD = 65
+logG = 75
+brxCompound = 2
+thiOn = 0
+gamma = 1
+spaceCompound = 1
+rxCompoundAngle = 5
+frameRate = 30
+postProcess = 1001
+contrast = 75
+bright = 75
+isOpenrxCompound = 1
+btoCAddb = 0
+fboContrast = 0
+attenuation = 0.8
+mi = 1.2
+ti = 1.2
+bMode = "nose2"
+txCycles = "2 period"
+txPosition = "convex_urology"
+gain = [30.0, 1.0, 0.0, 99.0]
+atgc = [
+    21977.0,
+    28177.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+    33500.0,
+]
+dtgc = [
+    185.0,
+    349.0,
+    350.0,
+    400.0,
+    414.0,
+    614.0,
+    650.0,
+    700.0,
+    800.0,
+    900.0,
+    1000.0,
+    1200.0,
+    1500.0,
+    1700.0,
+    1900.0,
+    2200.0,
+]
+demodulation = [3800000.0, 50000.0, 0.06]
+lPFilter = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
